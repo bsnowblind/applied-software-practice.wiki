@@ -7,4 +7,4 @@ The hardware selection for all SOCK solutions will consist of commonly available
 
 The embedded software for all SOCK solutions will consist of an embedded operating system to enable deterministic response, hardware drivers for all of the supported sensors, data acquisition algorithms, data transmission algorithms, and any application specific functionalities.</p>
 </div>
-<section>
+</section>
