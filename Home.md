@@ -1,5 +1,5 @@
 ## Executive Summary
-<section style="width: 100%;">
+<section style="width: 100%; float: left;">
 <div style="float: left;">
 <img src="images/Project_SOCK.png" alt="logo"> 
 The Smart Office Coffee Kegerator (SOCK) is a combination hardware solution to enable the intelligent monitoring of an in-office coffee kegerator system enabling further predictive analysis and data analytic opportunities.  The SOCK solution is designed for any office with a cold-brew coffee kegerator system looking to minimize the operation costs of the system to further enjoy the benefits provided by the system.
