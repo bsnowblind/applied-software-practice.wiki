@@ -9,6 +9,6 @@ The embedded software for all SOCK solutions will consist of an embedded operati
 ## Ground Control
 <img align="left" src="images/Ground-Control-1.png" width="400">
 One of the benefits of working remotely is that I have an excellent work environment already configured for the long hours working on this project. 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><hr>
 <img align="right" src="images/Ground-Control-2.png" width="400">With very minimal reconfiguration, I was able to set up the development hardware that I will be using at home.  The development hardware that will be located at my office will be attached to the kegerator system, but able to be developed on remotely.
 
