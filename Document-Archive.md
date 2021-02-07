@@ -3,4 +3,4 @@ The intent of this page is to provide a centralized repository for project docum
 #### Design Documents
 - <a href="docs/Project_Design_Rheaume.docx" download>Project S.O.C.K Design Document</a>
 #### Project Status Reports
-- Hello
+- _place_holder_
