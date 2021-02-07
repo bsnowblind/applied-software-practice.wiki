@@ -5,3 +5,5 @@ To enable the intelligent monitoring of an in-office coffee kegerator system, wh
 - Measure and report the fluid-side pressure
 - Measure and report the internal temperature of the kegerator
 - Measure and report the door opened or closed status
+
+<a id="raw-url" href="https://raw.githubusercontent.com/bsnowblind/project/master/doc/Project_Design_Rheaume.docx">Download FILE</a>
