@@ -6,3 +6,6 @@ The hardware selection for all SOCK solutions will consist of commonly available
 
 The embedded software for all SOCK solutions will consist of an embedded operating system to enable deterministic response, hardware drivers for all of the supported sensors, data acquisition algorithms, data transmission algorithms, and any application specific functionalities.
 
+## Ground Control
+<img align="left" src="images/Ground-Control-1.png">
+One of the benefits of the COVID virus and working remotely is that I have an excellent work environment already configured for the long hours working on this project.
