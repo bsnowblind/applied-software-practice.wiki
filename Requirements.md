@@ -6,4 +6,4 @@ To enable the intelligent monitoring of an in-office coffee kegerator system, wh
 - Measure and report the internal temperature of the kegerator
 - Measure and report the door opened or closed status
 
-<a href="docs/Project_Design_Rheaume.docx" download>Download FILE</a>
+For full p<a href="docs/Project_Design_Rheaume.docx" download>Download FILE</a>
