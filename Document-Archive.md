@@ -3,4 +3,5 @@ The intent of this page is to provide a centralized repository for project docum
 #### Design Documents
 - <a href="docs/Project_Design_Rheaume.docx" download>Project S.O.C.K Design Document</a>
 #### Project Status Reports
+- <a href="docs/PSR_WeekEnding_20210207.docx" download>Week Ending 2021-02-14</a>
 - <a href="docs/PSR_WeekEnding_20210207.docx" download>Week Ending 2021-02-07</a>
