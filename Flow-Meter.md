@@ -1,4 +1,4 @@
-<img align="left" src="images/SEN-HZ06K.png" style="width:200px;"/>
+<img align="left" src="images/SEN-HZ06K.png" width="200p"/>
 
 The **SEN-HZ06K** pulse signal water flow sensor is widely applied in industrial equipment, agricultural equipment and household electrical appliances.<br>
 
