@@ -4,7 +4,7 @@ The **SEN-HZ06K** pulse signal water flow sensor is widely applied in industrial
 
 
 The **SEN-HZ06K** pulse signal water flow sensor, with POM materials, had passed FDA certification enabling the device to be used in water dispensers, water purifiers, coffee machines, wine coolers, and kegerators. 
-<br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br>
 **Parameters**
 - Flow rate range: 0.3 ~ 3.5 Liters per minute (LPM)
 - Operating voltage: 4.5 ~ 18 Volts (VDC) at less than 15 milli-amps
