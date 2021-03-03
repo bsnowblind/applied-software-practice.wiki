@@ -2,6 +2,6 @@ The hardware selection for all SOCK solutions will consist of commonly available
 
 For this project the following components will be used for sensing:
 - [Flow Meter](Flow-Meter)
-- [Pressure Transducer][wiki/Pressure-Transducer]
-- [Temperature Sensor](wiki/Temperature-Sensor)
-- [Door Switch](wiki/Door-Switch)
+- [Pressure Transducer](Pressure-Transducer)
+- [Temperature Sensor](Temperature-Sensor)
+- [Door Switch](Door-Switch)
