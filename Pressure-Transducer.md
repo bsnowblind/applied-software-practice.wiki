@@ -1,14 +1,14 @@
 <img align="left" src="images/TE M3200.png" width="300"/>
 
-The **SEN-HZ06K** pulse signal water flow sensor is widely applied in industrial equipment, agricultural equipment and household electrical appliances.<br>
+The **M3200 pressure transducer** from the Microfused line of TE is suitable for measurement of liquid or gas pressure, even for difficult media such as contaminated water, steam, and mildly corrosive fluids<br>
 
-The **SEN-HZ06K** pulse signal water flow sensor, with POM materials, had passed FDA certification enabling the device to be used in water dispensers, water purifiers, coffee machines, wine coolers, and kegerators. 
-
-I was able to purchase the **SEN-HZ06K** component on [Amazon.com](https://www.amazon.com/Uxcell-SEN-HZ06K-Counter-0-3-4-0L-Diameter/dp/B01IYHSHBY/ref=sr_1_22?dchild=1&keywords=uxcell+flow+sensor&qid=1614734968&s=industrial&sr=1-22) for ~$14.00.  The lead-time was quoted for about one week.
+This product is geared towards industrial and commercial OEMs for small to high volume applications. Standard configurations are suitable for many applications. Please contact factory for your customization needs.
+ 
+M325M-000005-100PG
+I was able to purchase the **M325M-000005-100PG** component on [Digikey.com](https://www.digikey.com/en/products/detail/te-connectivity-measurement-specialties/M325M-000005-100PG/12617504) for ~$47.00
 <br><br><br><br><br><br>
 **Parameters**
-- Flow rate range: 0.3 ~ 4.0 Liters per minute (LPM)
-- Operating voltage: 4.5 ~ 18 Volts (VDC) at less than 15 milli-amps
-- Signal level: low: < 0.5 VDC | high: > 4.5 VDC
-- Duty cycle: 50%
-- Cumulative flow rate: 1 Liter per 1696 pulses with an accuracy of 5 ~ 8%
+- Pressure range: 0 ~ 100 PSI
+- Operating voltage: 9 ~ 30 Volts (VDC) at less than 5.0 milli-amps
+- Signal level: 4 ~ 20 mA
+- Accuracy: ±0.25% full-scale
