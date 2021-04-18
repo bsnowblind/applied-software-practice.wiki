@@ -11,4 +11,4 @@ I was able to purchase the **SEN-HZ06K** component on [Amazon.com](https://www.a
 - Operating voltage: 4.5 ~ 18 Volts (VDC) at less than 15 milli-amps
 - Signal level: low: < 0.5 VDC | high: > 4.5 VDC
 - Duty cycle: 50%
-- Cumulative flow rate: 1 Liter per 1696 pulses with an accuracy of 5 ~ 8%
+- Cumulative flow rate: 1 Liter per 2956 pulses with an accuracy of 5 ~ 8%
