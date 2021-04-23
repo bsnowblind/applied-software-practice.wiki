@@ -1,5 +1,6 @@
 The intent of this page is to provide a centralized repository for project documentation.  Project documents many include, but are not limited to, project design documents, project status reports, component datasheets, or advisory correspondences.
-
+#### Final Project Submission
+- <a href=".docs/Project_Final_Submission_Rheaume.docx" download>Project S.O.C.K Final Submission Document</a>
 #### Design Documents
 - <a href=".docs/Project_Design_Rheaume.docx" download>Project S.O.C.K Design Document</a>
 #### Project Status Reports
