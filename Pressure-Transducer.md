@@ -1,4 +1,4 @@
-<img align="left" src="images/TE M3200.png" width="300"/>
+<img align="left" src=".images/TE M3200.png" width="300"/>
 
 The **M3200 pressure transducer** from the Microfused line of TE is suitable for measurement of liquid or gas pressure, even for difficult media such as contaminated water, steam, and mildly corrosive fluids<br>
 
