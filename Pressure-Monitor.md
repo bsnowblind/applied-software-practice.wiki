@@ -11,3 +11,6 @@ I was able to purchase the **M325M-000005-100PG** component on [Digikey.com](htt
 - Operating voltage: 9 ~ 30 Volts (VDC) at less than 5.0 milli-amps
 - Signal level: 4 ~ 20 mA
 - Accuracy: ±0.25% full-scale
+
+## Class Diagram
+<img alt="pressure-monitor-diagram.png" src=".sketches/pressure-monitor-diagram.png"/>
