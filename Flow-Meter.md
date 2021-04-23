@@ -12,3 +12,6 @@ I was able to purchase the **SEN-HZ06K** component on [Amazon.com](https://www.a
 - Signal level: low: < 0.5 VDC | high: > 4.5 VDC
 - Duty cycle: 50%
 - Cumulative flow rate: 1 Liter per 2956 pulses with an accuracy of 5 ~ 8%
+
+## Class Diagram
+<img alt="flow-meter-diagram.png" src=".sketches/flow-meter-diagram.png"/>
