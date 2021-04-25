@@ -2,6 +2,6 @@ The hardware selection for all SOCK solutions will consist of commonly available
 
 For this project the following components will be used for sensing:
 - [Flow Meter](Flow-Meter)
-- [Pressure Monitoring](Pressure-Monitoring)
-- [Temperature Monitoring](Temperature-Monitoring)
+- [Pressure Monitoring](Pressure-Monitor)
+- [Temperature Monitoring](Temperature-Monitor)
 - [Door Switch](Door-Switch)
