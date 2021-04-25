@@ -1,5 +1,13 @@
 The intent of this page is to provide pertinent information regarding the use of the Davra PaaS environment.
 
+#### Metrics
+| Metric Key | Friendly Name |
+|:--:|:--:|
+| metric.tank.1.output.pressure | Nitrogen Output Pressure |
+| metric.station.1.flow.total | Total Flow|
+| metric.ambient.temperature | Internal Temperature |
+| event.contact	| Door state (0 = closed, 1 = open) |
+
 #### Requests
 
 The outline of the request to upload data is as follows:
